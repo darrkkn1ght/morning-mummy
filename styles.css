@@ -68,12 +68,13 @@ body {
 
 /* Elegant title */
 .morning-text {
-    font-family: 'Playfair Display', serif;
-    font-size: 3.2rem;
-    font-weight: 800;
-    background: linear-gradient(90deg, #f472b6 20%, #be185d 80%);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
+    font-family: 'Montserrat', Arial, sans-serif;
+    font-size: 1.15rem;
+    color: #3b224c;
+    line-height: 1.7;
+    margin-bottom: 18px;
+    font-style: normal;
+    font-weight: 500;
     background-clip: text;
     text-shadow: 0 4px 24px #f472b655, 0 1.5px 8px #be185d22;
     margin-bottom: 10px;
@@ -89,9 +90,9 @@ body {
 
 /* Animated floating crown */
 .crown {
-    font-size: 2.2rem;
-    margin: 0 auto 18px auto;
-    display: block;
+    font-size: 1.05rem;
+    color: #be185d;
+    font-weight: 700;
     animation: crownFloat 2.8s ease-in-out infinite alternate;
     filter: drop-shadow(0 2px 8px #fbbf2466);
 }
@@ -181,8 +182,8 @@ body {
 
 /* Professional title */
 .pro-title {
-    font-family: 'Playfair Display', serif;
-    font-size: 1.45rem;
+    font-family: 'Montserrat', Arial, sans-serif;
+    font-size: 1.25rem;
     font-weight: 700;
     color: #be185d;
     margin-bottom: 24px;
@@ -198,7 +199,7 @@ body {
     padding: 14px 38px;
     border-radius: 30px;
     font-size: 1.15rem;
-    font-family: 'Dancing Script', cursive;
+    font-family: 'Montserrat', Arial, sans-serif;
     font-weight: 700;
     cursor: pointer;
     box-shadow: 0 4px 18px #f472b655;
